@@ -1,4 +1,4 @@
-# Starland
+# Smile & Spikes
 
 Privacy Policy
 
